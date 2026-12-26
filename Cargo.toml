@@ -1,6 +1,6 @@
 [package]
 name = "irodori-extension-oracle"
-version = "0.1.8"
+version = "0.1.9-alpha.1"
 publish = false
 edition = "2021"
 license = "0BSD"
@@ -25,7 +25,7 @@ name = "irodori_extension_oracle"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.6" }
+irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.7-alpha.1" }
 oracle-rs = "0.1.7"
 serde_json = "1"
 tokio = { version = "1", features = ["rt-multi-thread", "sync"] }
